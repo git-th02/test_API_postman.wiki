@@ -28,7 +28,7 @@ Mã hóa dữ liệu: null
 - Ảnh mh
 <img width="934" alt="Ảnh màn hình 2024-05-31 lúc 11 22 15" src="https://github.com/git-th02/test_API_postman/assets/96609853/9021fb7a-f4d7-4040-b96d-77b1160fe697">
 - TH2
-<img width="934" alt="Ảnh màn hình 2024-05-31 lúc 23 47 45" src="https://github.com/git-th02/test_API_postman/assets/96609853/9beb82b9-2d82-417d-9b0d-c7bd1c0b28e0">
+<img width="934" alt="Ảnh màn hình 2024-05-31 lúc 23 47 45" src="https://github.com/git-th02/test_API_postman/assets/96609853/9beb82b9-2d82-417d-9b0d-c7bd1c0b28e0"> \
 Tên chủ đề: Nhóm chủ đề 1-8 \
 Bắt đầu mẫu:2024-05-30 13:51:28 ICT \
 Thời gian tải: 1025 \
