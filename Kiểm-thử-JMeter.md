@@ -7,7 +7,7 @@ Trang web kiểm thử: nasa.gov
 - Tạo một http request truy cập vao trang "nasa.gov"
 - Test trang chủ, image, ebooks của nasa với tên nasa, Img, Book
 ## Kết quả test
-### TH1 \
+### Nhóm 1 \
 Nhóm chủ đề 1-1 \
 Bắt đầu mẫu:2024-05-30 13:54:54 ICT \
 Thời gian tải: 1 \
@@ -28,7 +28,7 @@ Mã hóa dữ liệu: null
 - Ảnh mh
 <img width="934" alt="Ảnh màn hình 2024-05-31 lúc 11 22 15" src="https://github.com/git-th02/test_API_postman/assets/96609853/9021fb7a-f4d7-4040-b96d-77b1160fe697"> <br>
 
-### TH2 
+### Nhóm 2 
 
 - Nhóm chủ đề 1-8 
 
