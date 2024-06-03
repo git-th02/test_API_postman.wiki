@@ -7,7 +7,7 @@ Trang web kiểm thử: nasa.gov
 - Tạo một http request truy cập vao trang "nasa.gov"
 - Test trang chủ, image, ebooks của nasa với tên nasa, Img, Book
 ## Kết quả test
-### Nhóm 1 \
+### Nhóm 1 
 Nhóm chủ đề 1-1 \
 Bắt đầu mẫu:2024-05-30 13:54:54 ICT \
 Thời gian tải: 1 \
@@ -58,6 +58,8 @@ Mã hóa dữ liệu: null
 
  
 <img width="934" alt="Ảnh màn hình 2024-05-31 lúc 23 47 45" src="https://github.com/git-th02/test_API_postman/assets/96609853/9beb82b9-2d82-417d-9b0d-c7bd1c0b28e0"> <br>
+<img width="790" alt="Ảnh màn hình 2024-06-01 lúc 11 57 44" src="https://github.com/git-th02/test_API_postman/assets/96609853/f3f6595f-e883-4e44-9455-666dc9a1bac1"> 
+
 ## Đánh giá 
 - Dựa trên các thông số được cung cấp, trang web này có thể được đánh giá là tương đối tối ưu về tải trang, kích thước và hiệu suất. Các chỉ số như thời gian tải, độ trễ, byte đã gửi, v.v. đều ở mức khá tốt, cho thấy trang web được thiết kế và triển khai hiệu quả.
 
